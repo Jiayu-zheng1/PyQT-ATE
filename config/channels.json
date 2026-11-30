@@ -1,0 +1,36 @@
+{
+    "channels": [
+        {
+            "channel": 1,
+            "enable": true,
+            "port": "02133000",
+            "baudrate": 115200,
+            "station": "",
+            "fixture": ""
+        },
+        {
+            "channel": 2,
+            "enable": true,
+            "port": "02132000",
+            "baudrate": 115200,
+            "station": "",
+            "fixture": ""
+        },
+        {
+            "channel": 3,
+            "enable": true,
+            "port": "02131000",
+            "baudrate": 115200,
+            "station": "",
+            "fixture": ""
+        },
+        {
+            "channel": 4,
+            "enable": true,
+            "port": "02134000",
+            "baudrate": 115200,
+            "station": "",
+            "fixture": ""
+        }
+    ]
+}
