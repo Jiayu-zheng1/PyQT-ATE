@@ -1,0 +1,50 @@
+{
+    "app": {
+        "title": "B482 4Up ATE",
+        "operator_default": "",
+        "station": "",
+        "log_dir": "data/logs",
+        "db_path": "data/ate.db"
+    },
+    "config": {
+        "steps": "config/main.csv",
+        "limits": "config/limits.csv",
+        "channels": "config/channels.json"
+    },
+    "mode": {
+        "topology": "multi",
+        "trigger": "manual",
+        "stop_on_fail": true,
+        "single_channel": 1
+    },
+    "detect": {
+        "probe_cmd": "",
+        "expect": "",
+        "interval_ms": 600,
+        "cooldown_ms": 800,
+        "confirm_times": 1,
+        "timeout_ms": 300
+    },
+    "serial": {
+        "baudrate": 115200,
+        "read_timeout_ms": 50,
+        "reconnect_attempts": 3
+    },
+    "sn": {
+        "source": "manual",
+        "seq_prefix": "SN"
+    },
+    "ui": {
+        "columns": 2,
+        "log_max_lines": 2000,
+        "confirm_on_stop": true
+    },
+    "sfc": {
+        "enabled": false,
+        "station_id": "",
+        "endpoint": "",
+        "timeout_s": 5,
+        "retry_max": 20,
+        "backoff_s": 2
+    }
+}

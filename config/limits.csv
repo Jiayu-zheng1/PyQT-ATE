@@ -1,0 +1,29 @@
+item,low,high,unit,type,note
+Info_CheckDUT,PASSED,PASSED,,bool,设备连接检查
+Check_FGSN,PASSED,PASSED,,bool,FGSN 与扫描 SN 比对
+Info_UVPCheck,No Empty,No Empty,,str,UVP 版本
+Info_SOC,1,100,%,float,电池电量
+Read_Temperature,15,20,C,float,温度
+Read_Voltage,3650,4280,mV,float,电压
+BT_FW_Ver,No Empty,No Empty,,str,BT 固件版本
+MCU_FW_Ver,No Empty,No Empty,,str,MCU 固件版本
+CheckAquilaID,0x46,0x46,,str,Aquila ID
+Check_HWID,No Empty,No Empty,,str,硬件 ID
+Check_BTTX_POWER,True,True,,bool,BT TX 电源
+ReadTipRingVppFreq,True,True,,bool,Tip/Ring Vpp 频率
+checkTipVpp,60,80,mV,float,Tip Vpp
+checkTipFreq,450000,550000,Hz,float,Tip 频率
+checkRingVpp,60,80,mV,float,Ring Vpp
+checkRingFreq,250000,350000,Hz,float,Ring 频率
+Info_Voltage,3759,4280,mV,float,电压信息
+Battery_Voltage,3450,4280,mV,float,电池电压
+Charger_130mA_ReadVoltage,3450,4280,mV,float,充电电压
+Charger_130mA_ReadCurrent,117,143,mA,float,充电电流
+CheckCC1,217,370,mV,float,CC1
+CheckCC2,0,5,mV,float,CC2
+CheckHSI,15720000,16240000,Hz,float,HSI
+CheckNTC,15,38,C,float,NTC
+CheckDisAquilaHACur,-42,-30,mA,float,Aquila HA 电流
+CheckHallSensor,On,On,,bool,Hall Sensor
+CheckBattSACB,PASSED,PASSED,,bool,电池 SACB
+FinishSetting,True,True,,bool,完成设置
